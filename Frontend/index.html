@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>AI Tutor</h1>
+        
+        <div id="upload-section">
+            <h2>1. Upload Your Chapter PDF</h2>
+            <form id="upload-form">
+                <input type="file" id="pdf-file" accept=".pdf" required/>
+                <button type="submit">Upload & Process</button>
+            </form>
+            <div id="upload-status"></div>
+        </div>
+
+        <div id="chat-section" class="hidden">
+            <h2>2. Ask Questions</h2>
+            <div id="chat-window">
+                <div id="chat-messages">
+                    </div>
+            </div>
+            <form id="chat-form">
+                <input type="text" id="chat-input" placeholder="Ask about the topic..." required autocomplete="off">
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+
+</body>
+</html>

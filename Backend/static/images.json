@@ -1,0 +1,44 @@
+[
+  {
+    "id": "img_001",
+    "filename": "VibrationOfRubberBand.png",
+    "title": "Vibration of a Rubber Band",
+    "keywords": ["vibration", "sound", "rubber band", "pluck", "motion", "wave", "produce sound"],
+    "description": "A diagram showing how plucking a stretched rubber band causes it to vibrate back and forth, which produces sound."
+  },
+  {
+    "id": "img_002",
+    "filename": "MusicalInstrumentsVibrationChart.png",
+    "title": "Musical Instruments Vibration Chart",
+    "keywords": ["musical instruments", "vibration", "sound", "sitar", "flute", "drum", "strings", "air column", "membrane"],
+    "description": "A chart showing how different musical instruments produce sound: a sitar with vibrating strings, a flute with vibrating air, and a drum with a vibrating membrane."
+  },
+  {
+    "id": "img_003",
+    "filename": "CompressionAndRefraction.png",
+    "title": "Sound Wave Compression and Rarefaction",
+    "keywords": ["sound wave", "compression", "rarefaction", "tuning fork", "propagation", "longitudinal wave", "pressure"],
+    "description": "An illustration of a tuning fork creating a sound wave, showing the areas of high pressure (Compression) and low pressure (Rarefaction) as the wave propagates."
+  },
+  {
+    "id": "img_004",
+    "filename": "SchoolBellVibration.png",
+    "title": "School Bell Vibration",
+    "keywords": ["bell", "school bell", "vibration", "sound", "sound waves", "hammer", "ringing", "source of sound"],
+    "description": "A diagram of a school bell being struck by a hammer, showing the bell vibrating and sending out sound waves."
+  },
+  {
+    "id": "img_005",
+    "filename": "VocalCordsDiagram.png",
+    "title": "Vocal Cords Diagram",
+    "keywords": ["vocal cords", "voice", "sound", "human", "lungs", "air", "vibration", "larynx", "how humans speak"],
+    "description": "A diagram showing how air from the lungs passes through the vocal cords (in the larynx), causing them to vibrate and produce sound."
+  },
+  {
+    "id": "img_006",
+    "filename": "ReflectionOfSound.png",
+    "title": "Reflection of Sound Experiment",
+    "keywords": ["reflection", "sound", "experiment", "angle of incidence", "angle of reflection", "hard surface", "plywood", "tube", "stopwatch", "echo"],
+    "description": "An experiment setup to demonstrate the reflection of sound, showing sound from a stopwatch traveling down a tube, reflecting off a hard surface, and being heard in another tube."
+  }
+]

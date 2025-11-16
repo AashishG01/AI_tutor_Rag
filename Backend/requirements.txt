@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart      # For file uploads
+pypdf                 # For PDF extraction
+langchain             # For text chunking
+langchain-text-splitters  # <-- YEH ADD KAREIN
+langchain-community
+sentence-transformers # For free, local embeddings
+faiss-cpu             # For local vector store
+openai                # Or 'groq' if you prefer
+python-dotenv         # To manage API keys
+groq
