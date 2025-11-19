@@ -1,57 +1,50 @@
-/* frontend/style.css (Full-Screen Version) */
-
+/* Poore page ko full height banata hai */
 html, body {
     height: 100%;
     margin: 0;
     padding: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background: #f4f7f6;
-}
-
-body { 
-    display: flex; /* Changed from grid */
-    flex-direction: column; /* Stack container vertically */
+    display: flex;
+    flex-direction: column;
     color: #333;
-    font-size: 18px;
+    font-size: 18px; /* Font size bada rakha hai */
 }
 
+/* Main container jo screen par faila rahega */
 #container { 
     width: 100%;
-    /* max-width: 800px; <-- REMOVED */
-    height: 100vh; /* Fill the whole viewport height */
-    
-    display: flex; /* Use flexbox for layout */
-    flex-direction: column; /* Stack sections vertically */
-    
+    height: 100vh; /* Poori screen height lega */
+    display: flex;
+    flex-direction: column; /* Upar se neeche items arrange karega */
     background: #fff; 
     padding: 20px; 
-    box-sizing: border-box; /* Include padding in the height/width */
-    
-    /* Removed extra styling for full-screen */
+    box-sizing: border-box;
 }
 
 h1 {
     text-align: center;
     color: #007bff;
     margin-top: 0;
-    flex-shrink: 0; /* Don't shrink the title */
+    flex-shrink: 0;
 }
 
 h2 {
     border-bottom: 2px solid #eee;
     padding-bottom: 5px;
-    margin-top: 25px;
-    flex-shrink: 0; /* Don't shrink headings */
+    margin-top: 15px;
+    flex-shrink: 0;
 }
 
 #upload-section {
-    flex-shrink: 0; /* Don't shrink the upload section */
+    flex-shrink: 0;
 }
 
 .hidden { 
     display: none; 
 }
 
+/* Upload form styling */
 form { 
     display: flex; 
     gap: 10px; 
@@ -60,6 +53,9 @@ form {
 
 input[type="file"] {
     flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
 }
 
 input[type="text"] { 
@@ -71,13 +67,14 @@ input[type="text"] {
 }
 
 button { 
-    padding: 10px 15px; 
+    padding: 10px 20px; 
     background: #007bff; 
     color: white; 
     border: none; 
     border-radius: 4px; 
     cursor: pointer; 
     font-size: 16px;
+    font-weight: bold;
     transition: background-color 0.2s;
 }
 
@@ -85,63 +82,68 @@ button:hover {
     background: #0056b3; 
 }
 
-/* --- Key Changes for Full-Screen --- */
+/* --- Chat Section Changes --- */
 
 #chat-section {
-    display: flex; /* Use flexbox */
-    flex-direction: column; /* Stack chat window and form */
-    flex-grow: 1; /* Make this section fill remaining space */
-    min-height: 0; /* Fix for flexbox overflow issue */
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Ye bacha hua saara space lega */
+    min-height: 0; /* Overflow issue fix karne ke liye zaroori */
 }
 
 #chat-window { 
     border: 1px solid #ccc; 
-    /* height: 500px; <-- REMOVED */
-    flex-grow: 1; /* Make chat window fill available space */
-    
-    overflow-y: auto; 
-    padding: 10px; 
-    margin-bottom: 10px; 
+    flex-grow: 1; /* Chat box ko bada karta hai */
+    overflow-y: auto; /* Scrollbar aayega agar content zyada ho */
+    padding: 15px; 
+    margin-bottom: 15px; 
     border-radius: 4px; 
     background: #fafafa;
 }
 
 #chat-form {
-    flex-shrink: 0; /* Don't shrink the chat input form */
+    flex-shrink: 0;
 }
 
-/* ----------------------------------- */
-
+/* Message Styling */
 .message { 
     margin-bottom: 15px;
-    padding: 10px;
+    padding: 12px;
     border-radius: 8px;
-    line-height: 1.5;
-    max-width: 90%;
+    line-height: 1.6;
+    max-width: 85%;
 }
 
 .message.user { 
     background: #007bff;
     color: white;
-    margin-left: auto;
+    margin-left: auto; /* User message right side mein */
     text-align: right;
 }
 
 .message.ai { 
     background: #e9e9eb;
     color: #333;
-    margin-right: auto;
+    margin-right: auto; /* AI message left side mein */
 }
 
+/* --- IMAGE STYLING (FIX SIZE & SMALLER) --- */
 .message.ai img { 
-    max-width: 100%; 
-    border-radius: 4px; 
-    margin-top: 10px;
+    display: block;
+    width: 350px;        /* Fix chudayi (width) - Adjust karein agar aur chota chahiye */
+    height: 250px;       /* Fix lambayi (height) */
+    object-fit: contain; /* Image ko stretch hone se rokega, fit karega */
+    
+    border-radius: 6px; 
+    margin-top: 12px;
     border: 1px solid #ddd;
+    background-color: white; /* Agar image choti ho to background white rahe */
+    padding: 5px;
 }
 
 #upload-status { 
     font-weight: bold;
     text-align: center;
     margin-top: 10px;
+    color: #28a745; /* Green color for success */
 }

@@ -68,6 +68,9 @@ INSTRUCTIONS:
 2.  If the context doesn't contain the answer, state clearly "I'm sorry, but I cannot answer that question based on the provided text."
 3.  Be helpful, clear, and concise.
 4.  Do not make up information.
+5. **CRITICAL FOR DIAGRAMS:** If the user asks for a diagram or image, DO NOT say "I cannot show images" or "The text does not contain a diagram". 
+   Instead, **describe the concept** in detail based on the text and conclude with: "If a relevant diagram is available in my database, it will be displayed below this message."
+
 
 CONTEXT FROM THE CHAPTER:
 {context}
@@ -209,7 +212,7 @@ async def chat_with_topic(request: ChatRequest):
         #     temperature=0.3
         # )
         response = client.chat.completions.create(
-            # 'gpt-3.5-turbo' ko badal kar 'llama3-8b-8192' kar dein
+            
             model="llama-3.3-70b-versatile", 
             messages=[
                 {"role": "system", "content": "You are a helpful AI tutor."},
@@ -229,7 +232,7 @@ async def chat_with_topic(request: ChatRequest):
             best_image_doc, score = retrieved_images[0]
             
             # FAISS L2 distance score (lower is better). Tune this threshold.
-            if score < 1.0: 
+            if score < 1.5: 
                 image_filename = best_image_doc.metadata['filename']
                 # Construct the full, public-facing URL
                 image_url = f"http://localhost:8000/static/images/{image_filename}"
